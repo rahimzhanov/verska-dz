@@ -11,7 +11,6 @@ class MyServer(BaseHTTPRequestHandler):
         self.send_header("Content-type", "text/html")
         self.end_headers()
         
-       ``
         try:
             with open("contacts.html", "r", encoding="utf-8") as file:
                 html_content = file.read()
