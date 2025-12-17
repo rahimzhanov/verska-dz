@@ -1,0 +1,199 @@
+
+    /* Убираем синий цвет и подчеркивание у ВСЕХ ссылок */
+    a {
+        color: inherit !important;
+        text-decoration: none !important;
+    }
+    
+    /* Возвращаем подчеркивание при наведении (опционально) */
+    a:hover {
+        text-decoration: underline !important;
+    }
+
+    body {
+    overflow-x: hidden; /* убирает горизонтальный скролл */
+}
+
+
+.sidebar {
+min-height: 100vh;
+background-color: #121416;
+border-right: 1px solid #dee2e6;
+position: fixed;
+width: 250px;
+color: white;
+}
+
+.navbar-line {
+border-bottom: 1px solid white;
+    
+}
+        
+.main-content {
+
+margin-left: 250px;
+padding: 20px;
+}
+        
+/* Для мобильных устройств сайдбар скрываем */
+@media (max-width: 768px) {
+.sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    min-height: auto;
+    }
+    .main-content {
+    margin-left: 0;
+    }
+}
+
+
+.main-content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.products {
+    max-width: 850px;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 60px;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    height: 230px;
+    border: 2px solid gray;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-name {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    font-size: 23px;
+    font-weight: 500;
+    padding-top: 10px;
+    border-bottom: 2px solid grey;
+    
+    background-color: #e9e9e9;
+}
+
+.product-price{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.product-btn{
+    width: 85%;
+    height: 17%;
+    background-color: white;
+    border-radius: 10px;
+    border-color: rgb(0, 75, 146);
+    color: rgb(0, 75, 146);
+}
+
+.orders {
+    margin-top: 50px;
+    max-width: 950px;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 150px;
+}
+
+.order{
+ max-width: 350px;
+ box-shadow: 10px 5px 10px 5px #888;   
+ border-radius: 10px;
+ overflow: hidden;
+}
+
+.order-name{
+    width: 350px;
+    height: 200px;
+    background: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.order-activity {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 10px;
+}
+
+.order-btns {
+    border: 1px solid #002fff63;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+}
+
+.order-btn {
+    background: white;
+    border: none;
+    padding: 5px;
+    margin: 0;
+}
+
+
+.btn-left {
+   border-right: 1px solid #002fff63;;
+}
+
+
+.order-desc {
+    margin: 10px    ;
+}
+
+
+.order-time{
+    margin: 0;
+    padding: 0;
+}
+
+.contacts {
+    width: 1000px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+
+.contacts-form {
+    width: 400px;
+    border: 1px solid #002fff63;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.contacts-info{
+    width: 400px;
+}
+
+.contacts-btn {
+    background: #002fff;
+    color: white;
+    border: none;
+    border-radius: 10px ;
+}
+
+.contacts-input{
+    width: 350px;
+    border: 1px solid #002fff9c;
+    border-radius: 5px;
+   
+}
